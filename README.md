@@ -49,4 +49,18 @@ The Power BI report is organised into five sections:
 3. Perform data analysis and create calculated measures using DAX.
 4. Develop interactive charts, KPI cards and slicers.
 5. Design multiple dashboard pages.
-6. Analyse patterns and interpret the findings.
+
+   Insight and recommendation 
+   
+Social media usage and sleep duration are related
+Late-night usage and stress relation
+Social comparison and mental health impact comparison 
+Academic performance patterns altered
+
+ Practical recommendations
+ 
+Healthy screen-time boundaries
+Better sleep habits
+Digital wellbeing awareness
+Student counselling support
+7. Analyse patterns and interpret the findings.
