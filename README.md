@@ -1,4 +1,5 @@
 Impact of Social Media in Students’ Life – Power BI Dashboard
+
 📌 Project Overview
 This project analyses the impact of social media usage on students’ daily lives, focusing on social media habits, sleep patterns, mental health, stress levels and academic performance.
 The project uses Microsoft Power BI to transform student survey data into interactive dashboards and meaningful visual insights.
